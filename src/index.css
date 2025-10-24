@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Professional designer theme */
+    --background: 220 25% 10%;
+    --foreground: 210 40% 98%;
+
+    /* Card styling */
+    --card: 220 25% 14%;
+    --card-foreground: 210 40% 98%;
+
+    /* Popover styling */
+    --popover: 220 25% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary - Vibrant cyan/blue for CTAs */
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 25% 10%;
+    --primary-glow: 195 100% 65%;
+
+    /* Secondary - Softer variant */
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted elements */
+    --muted: 220 15% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Accent - Warm orange for highlights */
+    --accent: 25 95% 58%;
+    --accent-foreground: 220 25% 10%;
+    --accent-glow: 25 95% 70%;
+
+    /* Destructive states */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Borders and inputs */
+    --border: 220 20% 25%;
+    --input: 220 20% 20%;
+    --ring: 195 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(195 100% 50%) 0%, hsl(270 80% 55%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25 95% 58%) 0%, hsl(340 82% 52%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(220 25% 10%) 0%, hsl(220 25% 8%) 100%);
+
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(195 100% 50% / 0.3);
+    --shadow-glow-accent: 0 0 40px hsl(25 95% 58% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
